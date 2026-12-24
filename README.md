@@ -4,31 +4,22 @@ Personal portfolio site styled as a virtual desktop OS (TorrOS).
 
 ## Quick start
 
+Use Node 24, then run:
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
 Open the local URL Vite prints (usually `http://localhost:5173`).
 
-## Deploy to GitHub Pages
+## Maintainer docs
 
-This repo is configured for the **user site** at:
-
-`https://androiddoctorr.github.io/`
-
-1. Push to the `AndroidDoctorr.github.io` repo on GitHub.
-2. In the repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. Push to `main` (or run the **Deploy to GitHub Pages** workflow manually).
-
-The workflow runs `npm run build:pages`, which uses `--mode pages`, `.env.pages`, and `base: '/'`.
-
-### Project site instead (`/my-repo/`)
-
-If you deploy a **project site** (not `username.github.io`), set in `vite.config.js`:
-
-- `base: '/your-repo-name/'`
-- `VITE_SITE_URL=https://androiddoctorr.github.io/your-repo-name` in `.env.pages`
+- [Site overview](docs/overview.md) — features and where to edit content
+- [Roadmap](docs/roadmap.md) — prioritized fixes and next features
+- [Deploy to GitHub Pages](docs/deploy-github-pages.md) — local checks, deployment, and GoDaddy DNS
+- [Reset Git history](docs/reset-git-history.md) — start from one commit once the site is stable
+- [Suggestions](docs/suggestions.md) — content ideas, Photos, and easter eggs
 
 ## SEO & contact
 
@@ -43,6 +34,3 @@ If you deploy a **project site** (not `username.github.io`), set in `vite.config
 - `src/components/desktop/` - desktop icons and right-click menu
 - `src/components/taskbar/` - Start button, clock, and Start menu
 - `src/components/windows/` - draggable/resizable program windows
-- `reference/` - original JSON exports from the old site
-
-See `docs/plan.md` and `docs/roadmap.md` for the full vision.

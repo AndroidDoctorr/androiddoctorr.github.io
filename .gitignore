@@ -7,7 +7,7 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-docs
+# Track the shared site guides without exposing other local notes.
 reference
 node_modules
 dist
